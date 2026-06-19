@@ -1,0 +1,27 @@
+# Секреты — никогда не коммитим
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Логи и артефакты сканирования
+authorized_targets.txt
+*.log
+scan_targets/
+
+# Автогенерируемые PoC/exploit-скрипты (создаются динамически main.py)
+poc_*.py
+jarvis_directory_harvester.py
+
+# Скрипты с реальными целями — никогда не публиковать
+jarvis_verification_lab.py
+*_verification_lab.py
+
+# OS
+.DS_Store
+Thumbs.db
